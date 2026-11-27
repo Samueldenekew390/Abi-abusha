@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 
 const STORAGE_URL_KEY = 'https://tubebpmhfiynaoxiqupp.supabase.co';
-const STORAGE_ANON_KEY = 'cip_supabase_anon_key';
+const STORAGE_ANON_KEY = 'sb_publishable_tn8EFGucMYHl5paCj8Gmyw_9kr3PEE5';
 
 export const APPLICANT_BUCKET = 'applicant-images';
 
